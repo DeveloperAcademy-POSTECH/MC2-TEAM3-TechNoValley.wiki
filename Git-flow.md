@@ -1,5 +1,3 @@
-# MC2-TEAM3-TechNoValley
-
 ## Fork
 
 원본(메인)레포에서 브랜치를 생성하여 작업을 하는 것이 아니라, 각자 레포를 fork한 후, 본인의(포크한)레포에서 작업을 한 이후 원본(메인)레포에 PR을 요청하는 방식으로 진행하는 방법입니다.
@@ -104,10 +102,6 @@ git switch develop(main)
 - 아카데미 내부의 코딩 컨벤션 스타일을 참고해 주세요. 
 
 https://github.com/DeveloperAcademy-POSTECH/swift-style-guide
-
-## Member
-
-- Miya, Jigu, Tomato, Hayo, Surgeon, Kori
 
 ## PS
 
